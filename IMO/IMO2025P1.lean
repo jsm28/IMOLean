@@ -25,7 +25,7 @@ noncomputable def yAxis : AffineSubspace ℝ (EuclideanSpace ℝ (Fin 2)) where
 noncomputable def linexy0 : AffineSubspace ℝ (EuclideanSpace ℝ (Fin 2)) where
   carrier := {p | p 0 + p 1 = 0}
   smul_vsub_vadd_mem' c p₁ p₂ p₃ hp₁ hp₂ hp₃ := by
-    simp only [Fin.isValue, vsub_eq_sub, vadd_eq_add, Set.mem_setOf_eq, PiLp.add_apply,
+    simp only [Fin.isValue, vsub_eq_sub, vadd_eq_add, Set.mem_ofPred_eq, PiLp.add_apply,
       PiLp.smul_apply, PiLp.sub_apply, smul_eq_mul]
     suffices c * (p₁ 0 + p₁ 1 - (p₂ 0 + p₂ 1)) + (p₃ 0 + p₃ 1) = 0 by
       rw [← this]
