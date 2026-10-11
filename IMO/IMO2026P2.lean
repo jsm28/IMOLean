@@ -3,7 +3,11 @@ Copyright (c) 2026 Joseph Myers. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Joseph Myers
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 
 open Affine EuclideanGeometry Module

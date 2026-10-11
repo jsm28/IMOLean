@@ -1,38 +1,40 @@
-import IMO.IMO2020P2
-import IMO.IMO2020P3
-import IMO.IMO2020P4
-import IMO.IMO2020P5
-import IMO.IMO2020P6
-import IMO.IMO2021P1
-import IMO.IMO2021P2
-import IMO.IMO2021P3
-import IMO.IMO2021P5
-import IMO.IMO2021P6
-import IMO.IMO2022P1
-import IMO.IMO2022P2
-import IMO.IMO2022P3
-import IMO.IMO2022P5
-import IMO.IMO2022P6
-import IMO.IMO2023P1
-import IMO.IMO2023P3
-import IMO.IMO2023P4
-import IMO.IMO2023P5
-import IMO.IMO2023P6
-import IMO.IMO2024P1
-import IMO.IMO2024P2
-import IMO.IMO2024P3
-import IMO.IMO2024P4
-import IMO.IMO2024P5
-import IMO.IMO2024P6
-import IMO.IMO2025P1
-import IMO.IMO2025P2
-import IMO.IMO2025P3
-import IMO.IMO2025P4
-import IMO.IMO2025P5
-import IMO.IMO2025P6
-import IMO.IMO2026P1
-import IMO.IMO2026P2
-import IMO.IMO2026P3
-import IMO.IMO2026P4
-import IMO.IMO2026P5
-import IMO.IMO2026P6
+module
+
+public import IMO.IMO2020P2
+public import IMO.IMO2020P3
+public import IMO.IMO2020P4
+public import IMO.IMO2020P5
+public import IMO.IMO2020P6
+public import IMO.IMO2021P1
+public import IMO.IMO2021P2
+public import IMO.IMO2021P3
+public import IMO.IMO2021P5
+public import IMO.IMO2021P6
+public import IMO.IMO2022P1
+public import IMO.IMO2022P2
+public import IMO.IMO2022P3
+public import IMO.IMO2022P5
+public import IMO.IMO2022P6
+public import IMO.IMO2023P1
+public import IMO.IMO2023P3
+public import IMO.IMO2023P4
+public import IMO.IMO2023P5
+public import IMO.IMO2023P6
+public import IMO.IMO2024P1
+public import IMO.IMO2024P2
+public import IMO.IMO2024P3
+public import IMO.IMO2024P4
+public import IMO.IMO2024P5
+public import IMO.IMO2024P6
+public import IMO.IMO2025P1
+public import IMO.IMO2025P2
+public import IMO.IMO2025P3
+public import IMO.IMO2025P4
+public import IMO.IMO2025P5
+public import IMO.IMO2025P6
+public import IMO.IMO2026P1
+public import IMO.IMO2026P2
+public import IMO.IMO2026P3
+public import IMO.IMO2026P4
+public import IMO.IMO2026P5
+public import IMO.IMO2026P6
