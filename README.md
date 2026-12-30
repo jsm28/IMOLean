@@ -834,7 +834,7 @@ missing definitions for those problems listed as "OK" in this list.
 
 * IMO 2006 P1: OK.
 * IMO 2007 P2: parallelogram, cyclic quadrilateral, angle bisector.
-* IMO 2007 P4: angle bisector, area of triangle.
+* IMO 2007 P4: angle bisector.
 * IMO 2008 P1: OK.
 * IMO 2008 P6: convex quadrilateral, ray beyond.
 * IMO 2009 P2: OK.
@@ -871,12 +871,12 @@ would be appropriate in accordance with these conventions, again
 indicating what definitions should be added.
 
 * IMO 2006 P2: regular polygon and its interior (though arguably only technically geometrical for intersection of chords etc.).
-* IMO 2006 P6: convex polygon and its interior, area of a triangle and the polygon.
+* IMO 2006 P6: convex polygon and its interior, area of the polygon.
 * IMO 2007 P6: OK.
 * IMO 2011 P2: OK.
 * IMO 2013 P2: OK.
 * IMO 2013 P6: OK (only technically geometrical for intersection of chords).
-* IMO 2014 P6: area (for defining finite regions, though being bounded would be more natural in the absence of that definition).
+* IMO 2014 P6: OK.
 * IMO 2015 P1: OK.
 * IMO 2016 P3: convex (cyclic) polygon, area of that polygon.
 * IMO 2017 P3: OK.
@@ -905,11 +905,9 @@ preparing the pre-2006 list.
 * IMO 1962 P6: (isosceles triangle not specifying which two edges equal)
 * IMO 1963 P3: polygon and its interior angles (note that interior angles of a polygon aren't one of the kinds of angle currently in mathlib)
 * IMO 1964 P3: area of a circle
-* IMO 1964 P6: volume of a tetrahedron
 * IMO 1965 P3: distance between two lines / between line and plane, (line being parallel to plane), angle between two (not coplanar) lines in 3D
 * IMO 1966 P2: (isosceles triangle not specifying which two edges equal)
 * IMO 1967 P1: parallelogram as a solid shape with its interior
-* IMO 1967 P2: volume of a tetrahedron
 * IMO 1967 P4: geometrical construction
 * IMO 1971 P2: convex polyhedron and its vertices
 * IMO 1972 P2: dissection of quadrilateral into quadrilaterals (= tiling of quadrilateral by quadrilaterals, roughly)
